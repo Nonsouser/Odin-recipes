@@ -1,1 +1,1 @@
-# Odin-recipes
+Okay this is a project about a recipe website i'm going to be creating using my knowledge on what i learned from the odin project. i'll be able to demonstrate my HTML skills and hope to comntinue with my css journey
